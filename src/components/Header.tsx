@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Wallet, Download, Menu, X, Github } from "lucide-react";
 
-const GITHUB_REPO = "https://github.com/anthropics/restaking-hub-dapp";
+const GITHUB_REPO = "https://github.com/thomasrobert-1004/restaking-apy";
 
 interface HeaderProps {
   walletConnected: boolean;

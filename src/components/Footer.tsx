@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Github, Download, ExternalLink } from "lucide-react";
 
-const GITHUB_REPO = "https://github.com/anthropics/restaking-hub-dapp";
+const GITHUB_REPO = "https://github.com/thomasrobert-1004/restaking-apy";
 
 const Footer = () => (
   <footer className="border-t border-border py-10">
